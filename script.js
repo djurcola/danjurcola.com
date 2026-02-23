@@ -22,4 +22,4 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 100 * index);
     });
 });
-
+ 
